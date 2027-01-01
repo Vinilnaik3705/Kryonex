@@ -1,6 +1,6 @@
 # ⬡ Kryonex - Advanced Trading Simulation Platform
 
-Kryonex is a high-performance, real-time trading simulation platform designed to help users master the financial markets without risk. Featuring a mobile-first responsive design, advanced AI analysis, and professional-grade data visualization.
+Kryonex is a high-performance, real-time trading simulation platform designed to help users master the financial markets without risk. Featuring a mobile-first responsive design, advanced AI analysis, and professional-grade data visualizations.
 
 ## ✨ Core Features
 
