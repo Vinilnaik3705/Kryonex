@@ -64,7 +64,7 @@ Kryonex is a high-performance, real-time trading simulation platform designed to
 
 ## 💾 Trading-state persistence
 
-- Signed-in trading state is stored in PostgreSQL tables managed by versioned migrations.
+- Signed-in trading state is stored in PostgreSQL schema tables managed by versioned migrations.
 - Run `cd backend && npm run migrate` after configuring `DATABASE_URL`.
 - Wallets, holdings, orders, and permanent trade history are served through `/api/trading`.
 - PostgreSQL is required for authoritative trading operations; the application does not fall back to browser or JSON state for trades.
